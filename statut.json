@@ -1,0 +1,92 @@
+{
+ "etat": "ok",
+ "plex": true,
+ "live": false,
+ "recents": [
+  {
+   "titre": "24 heures chrono",
+   "detail": "Nouvelle série",
+   "type": "Série",
+   "ajoute": "2026-11-30",
+   "affiche": "affiches/6f52613a82a4.jpg"
+  },
+  {
+   "titre": "American Horror Story",
+   "detail": "Nouvelle série",
+   "type": "Série",
+   "ajoute": "2026-11-30",
+   "affiche": "affiches/368414aaa743.jpg"
+  },
+  {
+   "titre": "The Big Bang Theory",
+   "detail": "Nouvelle série",
+   "type": "Série",
+   "ajoute": "2026-11-30",
+   "affiche": "affiches/0fa27b87e3a0.jpg"
+  },
+  {
+   "titre": "Rumba la vie",
+   "detail": "2022",
+   "type": "Film",
+   "ajoute": "2026-11-29",
+   "affiche": "affiches/28f3990aa4b4.jpg"
+  },
+  {
+   "titre": "Batman Begins",
+   "detail": "2005",
+   "type": "Film",
+   "ajoute": "2026-11-29",
+   "affiche": "affiches/662d0c85573b.jpg"
+  },
+  {
+   "titre": "The Dark Knight Rises",
+   "detail": "2012",
+   "type": "Film",
+   "ajoute": "2026-11-29",
+   "affiche": "affiches/421cb2dca73d.jpg"
+  },
+  {
+   "titre": "The Dark Knight : Le Chevalier noir",
+   "detail": "2008",
+   "type": "Film",
+   "ajoute": "2026-11-29",
+   "affiche": "affiches/f9ef3b3974da.jpg"
+  },
+  {
+   "titre": "Moon: La Face cachée",
+   "detail": "2009",
+   "type": "Film",
+   "ajoute": "2026-11-28",
+   "affiche": "affiches/bb0f199aae78.jpg"
+  },
+  {
+   "titre": "Exhuma",
+   "detail": "2024",
+   "type": "Film",
+   "ajoute": "2026-11-28",
+   "affiche": "affiches/7d7e15277304.jpg"
+  },
+  {
+   "titre": "L'Apprenti sorcier",
+   "detail": "2010",
+   "type": "Film",
+   "ajoute": "2026-11-28",
+   "affiche": "affiches/f7ac99de1b9c.jpg"
+  },
+  {
+   "titre": "Off Campus",
+   "detail": "Saison 1",
+   "type": "Série",
+   "ajoute": "2026-11-28",
+   "affiche": "affiches/3ab7d6dbd294.jpg"
+  },
+  {
+   "titre": "Projet Dernière Chance",
+   "detail": "2026",
+   "type": "Film",
+   "ajoute": "2026-11-28",
+   "affiche": "affiches/bc62aba189f6.jpg"
+  }
+ ],
+ "maj": "2026-12-12T11:30:37+00:00"
+}
